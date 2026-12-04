@@ -64,6 +64,27 @@ html{scroll-padding-top:1.1rem}
 @media (max-width:680px){#sql{padding-top:2rem}#sql .section-heading{margin-bottom:1.5rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media (max-width:420px){.lab-top{flex-wrap:wrap}.lab-top>div{min-width:0}.lab-badge{white-space:normal}}
+/* Match input and output vertically, with the code above both. */
+.query-workspace{max-width:none;padding:0}
+.query-workspace .query-code{margin-block:.5rem}
+.compare-caption{margin:1.25rem 0 .55rem;padding:.55rem .8rem;background:#eaf3f5;border:1px solid #d0e1e5;border-radius:.35rem;color:#214b61}
+.compare-caption span{font-size:.85rem;font-weight:800}
+.compare-caption p{margin:0;font-size:.8rem}
+.lab-compare{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:1rem}
+.lab-compare .sample-panel{display:flex;flex-direction:column;min-width:0}
+.lab-compare .sample-heading{margin-bottom:.65rem}
+.output-panel{background:#fffefa;border-color:#cbdde7}
+.output-panel .result-area{margin:0;padding:0;border:0;min-height:0}
+.output-panel .result-placeholder{margin:0}
+#result-count[hidden]{display:none}
+.lab-compare .data-table td,.lab-compare .data-table th{padding:.47rem .36rem;line-height:1.35;white-space:nowrap}
+.lab-compare .data-table{min-width:100%!important;width:100%}
+.lab-compare .data-table th{white-space:normal}
+.lab-compare .data-table td,.lab-compare .data-table th{padding:.47rem .36rem!important;line-height:1.35!important}
+@media(max-width:480px){.lab-compare .data-table{font-size:.75rem!important}.lab-compare .data-table td,.lab-compare .data-table th{padding-inline:.25rem!important}}
+#source-body .origin-tag,#result-area .origin-tag{display:inline-grid;place-items:center;vertical-align:middle;width:1.05rem;height:1.05rem;margin-right:.35rem;background:#dfedf7;border:1px solid #9ab9ce;border-radius:50%;color:#204e6c;font-weight:800;font-size:.6rem;line-height:1}
+.syntax-tip code{white-space:normal}
+@media(max-width:950px){.lab-compare{grid-template-columns:minmax(0,1fr)}}
 </style></head>
 <body>
 <a class="skip-link" href="#main">Skip to lesson</a>
@@ -74,11 +95,14 @@ html{scroll-padding-top:1.1rem}
 FROM Products
 WHERE Price &gt; 20;</code></pre><div class="code-legend"><span class="legend-select"><b>SELECT</b> columns</span><span class="legend-from"><b>FROM</b> table</span><span class="legend-where"><b>WHERE</b> condition</span><span class="legend-end"><b>;</b> end</span></div></div></div>
 <div class="sql-basics"><article><span class="mini-label">01 / SELECT</span><h3>Choose columns</h3><p><code>SELECT ProductName, Price</code> shows those two fields. <code>SELECT *</code> means all fields.</p></article><article><span class="mini-label">02 / FROM</span><h3>Choose a table</h3><p><code>FROM Products</code> tells SQL which table to read. Use the exact table and field names.</p></article><article><span class="mini-label">03 / WHERE</span><h3>Choose records</h3><p><code>WHERE Price &gt; 20</code> keeps only rows that meet the condition.</p></article></div>
-<div class="syntax-tip"><div><span>✎</span><p><strong>Text and numbers</strong><br>Write a text value in single quotes, as in <code>WHERE ProductName = 'Notebook'</code>. A numeric value, such as <code>25</code>, has no quotes.</p></div><div><span>↕</span><p><strong>Sort the result</strong><br><code>ORDER BY Price DESC</code> sorts highest first. <code>ASC</code> sorts lowest first and is the default.</p></div></div>
+<div class="syntax-tip"><div><span>✎</span><p><strong>Text and numbers</strong><br>Write a text value in single quotes, as in <code>WHERE ProductName = 'Notebook'</code>. A numeric value, such as <code>25</code>, has no quotes.</p></div><div><span>↕</span><p><strong>Sort the result</strong><br><code>ORDER BY Price ASC</code> sorts lowest first (the default). <code>ORDER BY Price DESC</code> sorts highest first.</p></div></div>
 <div class="lab-section" id="lab"><div class="lab-top"><div><p class="eyebrow">AN INTERACTIVE EXAMPLE</p><h2>Try the query notebook.</h2><p>Choose a topic, then run its example. Read the result table before moving on.</p></div><span class="lab-badge">SQL / 01</span></div>
 <div class="lab-layout"><aside class="query-menu" aria-label="SQL example topics"><p class="mini-label">CHOOSE AN EXAMPLE</p><div id="query-tabs" class="query-tabs"></div></aside>
-<div class="lab-compare"><div class="sample-panel"><div class="sample-heading"><div><p class="mini-label">SAMPLE DATA / INPUT</p><h3>Products</h3></div><span class="fiction-tag">FICTIONAL</span></div><p>Keep these six records in view while you read the query and its result.</p><div class="table-wrapper"><table class="data-table sample-table" id="source-table"><caption class="sr-only">Fictional sample Products table</caption><thead><tr><th scope="col">ProductID</th><th scope="col">ProductName</th><th scope="col">SupplierID</th><th scope="col">CategoryID</th><th scope="col">Price</th></tr></thead><tbody id="source-body"></tbody></table></div><p class="dataset-note" id="source-note">Run an example to highlight the rows used in the result. These are not the W3Schools data.</p></div>
-<div class="query-workspace"><div class="query-heading"><div><span class="mini-label" id="query-unit">EXAMPLE 01</span><h3 id="query-title">Select columns</h3></div><span class="query-label">SQL</span></div><p id="query-description" class="query-description"></p><pre class="query-code"><code id="query-code"></code></pre><div class="sql-colour-legend" aria-label="SQL colour key"><span class="legend-select">SELECT</span><span class="legend-from">FROM</span><span class="legend-where">WHERE</span><span class="legend-order">ORDER BY</span><span class="legend-condition">AND / OR / NOT</span><span class="legend-end">; end</span></div><div class="run-row"><button id="run-query" class="button primary run-button" type="button"><span aria-hidden="true">▶</span> Run example</button><span id="query-hint">Compare the result with the sample data.</span></div><div id="result-area" class="result-area" aria-live="polite"><p class="result-placeholder">Choose an example and press <strong>Run example</strong> to see its result.</p></div></div></div></div></div>
+<div class="query-workspace"><div class="query-heading"><div><span class="mini-label" id="query-unit">EXAMPLE 01</span><h3 id="query-title">Select columns</h3></div><span class="query-label">SQL</span></div><p id="query-description" class="query-description"></p><pre class="query-code"><code id="query-code"></code></pre><div class="sql-colour-legend" aria-label="SQL colour key"><span class="legend-select">SELECT</span><span class="legend-from">FROM</span><span class="legend-where">WHERE</span><span class="legend-order">ORDER BY</span><span class="legend-condition">AND / OR / NOT</span><span class="legend-end">; end</span></div><div class="run-row"><button id="run-query" class="button primary run-button" type="button"><span aria-hidden="true">▶</span> Run example</button><span id="query-hint">Compare the result with the sample data.</span></div></div>
+<div class="compare-caption"><span>Compare the two tables</span><p id="compare-help">The Products table stays in its original order.</p></div>
+<div class="lab-compare"><div class="sample-panel"><div class="sample-heading"><div><p class="mini-label">SAMPLE DATA / INPUT</p><h3>Products</h3></div><span class="fiction-tag">FICTIONAL</span></div><div class="table-wrapper"><table class="data-table sample-table" id="source-table"><caption class="sr-only">Fictional sample Products table</caption><thead><tr><th scope="col">Product<wbr>ID</th><th scope="col">Product<wbr>Name</th><th scope="col">Supplier<wbr>ID</th><th scope="col">Category<wbr>ID</th><th scope="col">Price</th></tr></thead><tbody id="source-body"></tbody></table></div><p class="dataset-note" id="source-note">Run an example to highlight the rows used in the result. These are not the W3Schools data.</p></div>
+<div class="sample-panel output-panel"><div class="sample-heading"><div><p class="mini-label">QUERY OUTPUT</p><h3>Result</h3></div><span id="result-count" class="fiction-tag" aria-hidden="true" hidden></span></div>
+<div id="result-area" class="result-area" aria-live="polite"><p class="result-placeholder">Press <strong>Run example</strong> to see the result here.</p></div></div></div></div></div>
 <div class="concept-heading"><p class="eyebrow">KEEP THESE IDEAS CLOSE</p><h2>Small keywords, different jobs.</h2><p>Use these notes while exploring the examples above.</p></div>
 <div class="concept-grid"><article><span class="concept-number">01</span><h3>AND / OR / NOT</h3><p><b>AND</b>: every condition must be true. <b>OR</b>: at least one must be true. <b>NOT</b>: excludes a condition.</p><p class="fine-print">Use parentheses when combining conditions so the grouping is clear.</p></article><article><span class="concept-number">02</span><h3>DISTINCT / IN</h3><p><b>DISTINCT</b> removes repeated result values. <b>IN</b> checks whether a value is in a list.</p></article><article><span class="concept-number">03</span><h3>BETWEEN</h3><p><code>BETWEEN 12 AND 30</code> includes both 12 and 30. It selects values within a range.</p></article><article><span class="concept-number">04</span><h3>MIN / MAX / COUNT</h3><p><b>MIN</b> and <b>MAX</b> find the smallest and largest values. <b>COUNT(*)</b> counts rows.</p></article><article><span class="concept-number">05</span><h3>AVG / SUM / AS</h3><p><b>AVG</b> finds a numeric average; <b>SUM</b> adds values. <b>AS</b> gives a result column a readable label.</p><p class="fine-print">COUNT(column), AVG and SUM ignore NULL values; COUNT(*) counts rows.</p></article><article><span class="concept-number">06</span><h3>Comparison operators</h3><p><code>=</code> equal · <code>&lt;&gt;</code> not equal · <code>&gt;</code> / <code>&lt;</code> greater / less · <code>&gt;=</code> / <code>&lt;=</code> include the boundary.</p><p class="fine-print">The guide also lists <code>LIKE</code> for text patterns.</p></article></div></section>
 <div class="section-wrap optional-notes"><details class="source-figure"><summary><span>Optional: more examples from the SQL notes</span><span class="summary-indicator">+</span></summary><div class="extra-content"><article><h3>Count different values</h3><pre><code class="highlight-sql">SELECT COUNT(DISTINCT CategoryID) AS CategoryCount
@@ -107,7 +131,8 @@ const queryExamples = [
  {label:'AND',title:'Both conditions',description:'A product must be in category 3 AND cost more than 25.',sql:'SELECT *\nFROM Products\nWHERE CategoryID = 3 AND Price > 25;',columns:allColumns,run:()=>products.filter(row=>row.CategoryID===3 && row.Price>25),note:'Both parts of the condition must be true.'},
  {label:'OR',title:'Either condition',description:'Keep a product if it is in category 1 OR its price is at least 30.',sql:'SELECT *\nFROM Products\nWHERE CategoryID = 1 OR Price >= 30;',columns:allColumns,run:()=>products.filter(row=>row.CategoryID===1 || row.Price>=30),note:'A row is included when one or both conditions are true.'},
  {label:'NOT',title:'Exclude a condition',description:'Keep products that are not in category 2.',sql:'SELECT *\nFROM Products\nWHERE NOT CategoryID = 2;',columns:allColumns,run:()=>products.filter(row=>row.CategoryID!==2),note:'NOT reverses the condition in this example.'},
- {label:'ORDER BY',title:'Sort the result',description:'Display names and prices with the highest price first.',sql:'SELECT ProductName, Price\nFROM Products\nORDER BY Price DESC;',columns:['ProductName','Price'],run:()=>project([...products].sort((a,b)=>b.Price-a.Price),['ProductName','Price']),note:'DESC means descending. ASC means ascending.'},
+ {label:'ORDER BY ASC',title:'Sort prices: lowest first',description:'Keep the same products, but list them from cheapest to most expensive.',sql:'SELECT ProductName, Price\nFROM Products\nORDER BY Price ASC;',columns:['ProductName','Price'],sort:true,run:()=>project([...products].sort((a,b)=>a.Price-b.Price),['ProductName','Price']),note:'ASC means ascending: 8 → 45. The original table does not change.'},
+ {label:'ORDER BY DESC',title:'Sort prices: highest first',description:'Display names and prices with the highest price first.',sql:'SELECT ProductName, Price\nFROM Products\nORDER BY Price DESC;',columns:['ProductName','Price'],sort:true,run:()=>project([...products].sort((a,b)=>b.Price-a.Price),['ProductName','Price']),note:'DESC means descending: 45 → 8. The original table does not change.'},
  {label:'IN',title:'Choose from a list',description:'Find products supplied by supplier 1 or supplier 3.',sql:'SELECT *\nFROM Products\nWHERE SupplierID IN (1, 3);',columns:allColumns,run:()=>products.filter(row=>[1,3].includes(row.SupplierID)),note:'IN is a shorter way to check several possible values.'},
  {label:'BETWEEN',title:'Select a range',description:'Find products priced from 12 to 30, including both endpoints.',sql:'SELECT *\nFROM Products\nWHERE Price BETWEEN 12 AND 30;',columns:allColumns,run:()=>products.filter(row=>row.Price>=12 && row.Price<=30),note:'12 and 30 are both included in the result.'},
  {label:'MIN / MAX',title:'Find the extremes',description:'Return the smallest and largest price in the table.',sql:'SELECT MIN(Price) AS MinPrice,\n       MAX(Price) AS MaxPrice\nFROM Products;',columns:['MinPrice','MaxPrice'],run:()=>[{MinPrice:Math.min(...products.map(row=>row.Price)),MaxPrice:Math.max(...products.map(row=>row.Price))}],note:'AS provides a name for each result column.'},
@@ -133,7 +158,7 @@ const sourceRowMatches=[
  ()=>products,()=>products,()=>products.filter(r=>r.Price>=25),
  ()=>products.filter(r=>r.CategoryID===3&&r.Price>25),
  ()=>products.filter(r=>r.CategoryID===1||r.Price>=30),
- ()=>products.filter(r=>r.CategoryID!==2),()=>products,
+ ()=>products.filter(r=>r.CategoryID!==2),()=>products,()=>products,
  ()=>products.filter(r=>[1,3].includes(r.SupplierID)),
  ()=>products.filter(r=>r.Price>=12&&r.Price<=30),()=>products,
  ()=>products.filter(r=>r.CategoryID===3),()=>products
@@ -144,6 +169,7 @@ function markSourceRows(index) {
  document.getElementById('source-note').textContent='Green rows are used to produce this result. These six rows are fictional, not the W3Schools data.';
 }
 function clearSourceRows() {
+ document.querySelectorAll('#source-body .origin-tag').forEach(tag=>tag.remove());
  document.querySelectorAll('#source-body tr').forEach(tr=>tr.classList.remove('is-contributing'));
  document.getElementById('source-note').textContent='Run an example to highlight the rows used in the result. These are not the W3Schools data.';
 }
@@ -172,7 +198,15 @@ const code=document.getElementById('query-code');
 const description=document.getElementById('query-description');
 const resultArea=document.getElementById('result-area');
 const runButton=document.getElementById('run-query');
-const placeholder=()=>{resultArea.replaceChildren();const p=el('p','result-placeholder');p.append('Choose an example and press ');const strong=el('strong','','Run example');p.append(strong,' to see its result.');resultArea.appendChild(p)};
+const compareHelp=document.getElementById('compare-help');
+const resultCount=document.getElementById('result-count');
+function tagProduct(cell, name){
+ const index=products.findIndex(product=>product.ProductName===name);
+ if(index<0)return;
+ const tag=el('span','origin-tag',String.fromCharCode(65+index));tag.setAttribute('aria-label','Row '+tag.textContent);
+ cell.prepend(tag);
+}
+const placeholder=()=>{compareHelp.textContent='The Products table stays in its original order.';resultCount.hidden=true;resultArea.replaceChildren();const p=el('p','result-placeholder');p.append('Choose an example and press ');const strong=el('strong','','Run example');p.append(strong,' to see its result.');resultArea.appendChild(p)};
 queryExamples.forEach((item,index)=>{
   const button=el('button','query-tab',item.label);
   button.type='button';button.dataset.index=String(index);button.setAttribute('aria-pressed','false');
@@ -189,14 +223,18 @@ function setExample(index) {
 function showResult() {
  const example=queryExamples[activeIndex],rows=example.run();
  markSourceRows(activeIndex);resultArea.replaceChildren();
- const meta=el('div','result-meta');
- meta.append(el('strong','','Result'),el('span','',rows.length+' '+(rows.length===1?'row':'rows')));
- resultArea.appendChild(meta);
+ resultCount.textContent=rows.length+' '+(rows.length===1?'row':'rows');resultCount.hidden=false;
+ const srCount=el('span','sr-only',resultCount.textContent);resultArea.appendChild(srCount);
+ compareHelp.textContent=example.sort?'Match the letters to track each product. Only the row order changes.':'Green rows in Products are used to produce the result.';
+ if(example.sort){
+  document.querySelectorAll('#source-body tr').forEach((tr,i)=>{const cell=tr.cells[1];if(!cell.querySelector('.origin-tag'))tagProduct(cell,products[i].ProductName)});
+  document.getElementById('source-note').textContent='The letters are visual guides, not part of the data.';
+ }
  const wrap=el('div','table-wrapper'),table=el('table','data-table');
  const thead=el('thead'),header=el('tr');
  example.columns.forEach(column=>{const th=el('th','',column);th.scope='col';header.appendChild(th)});
  thead.appendChild(header);table.appendChild(thead);
- const tbody=el('tbody');fillRows(tbody,rows,example.columns);table.appendChild(tbody);wrap.appendChild(table);resultArea.appendChild(wrap);
+ const tbody=el('tbody');fillRows(tbody,rows,example.columns);if(example.sort)[...tbody.rows].forEach((tr,i)=>tagProduct(tr.cells[0],rows[i].ProductName));table.appendChild(tbody);wrap.appendChild(table);resultArea.appendChild(wrap);
  resultArea.appendChild(el('p','result-note',example.note));
 }
 runButton.addEventListener('click',showResult);
