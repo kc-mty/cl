@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="S1 Computer Literacy: learn basic HTML tags with code examples, then practise in a live editor.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' data:;frame-src blob:;object-src 'none';connect-src 'none';form-action 'none';base-uri 'none'">
+<title>Basic HTML Tags | S1 Computer Literacy</title>
+<style>
+:root{--ink:#1c2d48;--muted:#496278;--blue:#244aa2;--mint:#e5f4ef;--line:#dce4ef;--light:#f7faff;--mono:Consolas,"SFMono-Regular",monospace}*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:16px/1.55 "Trebuchet MS",system-ui,sans-serif}button,select,textarea{font:inherit}a{color:var(--blue)}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4d74d2;outline-offset:3px}.wrap{width:min(1050px,calc(100% - 48px));margin:auto}.mast{background:#fff;border-bottom:1px solid var(--line)}.mast .wrap{height:57px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:.87rem;font-weight:800;letter-spacing:.05em;color:#3c527a}.brand code{display:inline-block;background:#eaf0ff;color:#3357a3;padding:4px 9px;margin-right:8px;border-radius:7px}.mast a{font-size:.86rem}.hero{background:linear-gradient(110deg,#e8f4ff,#f1ebff);background-image:linear-gradient(110deg,#e8f4ffe0,#f1ebffe0),repeating-linear-gradient(0deg,transparent 0 21px,#8aadd2 22px),repeating-linear-gradient(90deg,transparent 0 21px,#8aadd2 22px)}.hero .wrap{padding:37px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:28px}.hero h1{font-size:clamp(2.35rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.065em;margin:4px 0 8px}.hero p{margin:0;color:var(--muted)}.hero p:first-child,.kicker{color:#36558a;text-transform:uppercase;letter-spacing:.1em;font-size:.83rem;font-weight:800;margin:0}.badge-art{display:flex;gap:13px;transform:rotate(-4deg);font-family:var(--mono);font-size:1.32rem;font-weight:800}.badge-art span{white-space:nowrap;border-radius:12px;padding:10px 13px;background:#fff;color:#3357a3;box-shadow:0 7px 18px #303b7018}.badge-art span:nth-child(2){background:#e8f9ec;color:#236456;transform:rotate(10deg)}.modebar{padding-top:23px;display:flex;gap:8px;flex-wrap:wrap}.mode{background:#fff;color:#284980;border:1px solid #c7d5ed;border-radius:9px;padding:9px 16px;font-weight:800;text-decoration:none}.mode[aria-current="page"]{background:#244aa2;color:#fff;border-color:#244aa2}.chapterbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:12px 0;border-block:1px solid var(--line)}.chip{color:#405978;background:white;border:1px solid #d2dfef;border-radius:999px;padding:6px 11px;font-size:.88rem;font-weight:750;text-decoration:none}.chip[aria-current="page"]{color:#18448e;border-color:#a8bce2;background:#e5efff}.chaptertitle{margin:26px 0 8px;font-size:clamp(1.85rem,4vw,2.75rem);letter-spacing:-.035em;line-height:1.1}.chapterhint{color:var(--muted);margin:0 0 17px}.lesson{margin:0 0 15px;padding:18px 20px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 3px 13px #2f587505}.lesson h3{font-size:1.22rem;line-height:1.24;margin:0 0 5px}.lesson h3 code{color:#244aa2;font-family:var(--mono);font-size:1.05em}.lesson>p{margin:0 0 13px;color:var(--muted)}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border:1px solid #d9e3f0;border-radius:9px}.sample-code,.result{min-width:0;font-family:var(--mono)}.sample-code{background:#edf2fb;padding:10px 12px}.sample-code pre{margin:4px 0 0;overflow:auto;font: .91rem/1.55 var(--mono);color:#223963}.label{display:block;color:#435d89;font:800 .77rem/1.3 "Trebuchet MS",system-ui,sans-serif;letter-spacing:.055em;text-transform:uppercase}.result .label{background:#eaf6ef;padding:10px 12px;color:#226554}.result iframe{display:block;border:0;width:100%;background:#fff}.labframe{margin:12px 0 0}.labframe iframe{width:100%;min-height:305px;flex:1}.panel{min-width:0;display:flex;flex-direction:column}.sectionbutton{border:1px solid #b8cae6;border-radius:9px;background:#fff;color:#24447e;padding:8px 13px;font-weight:750;text-decoration:none}.sectionbutton.primary{background:#244aa2;border-color:#244aa2;color:white}.chapterend{display:flex;gap:9px;flex-wrap:wrap;margin:19px 0 32px}.note{font-size:.92rem!important;border-left:3px solid #b2c6ef;padding-left:9px;margin:12px 0 0!important}.practicebar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.practicebar select{max-width:100%;background:#fff;color:var(--ink);padding:8px 30px 8px 10px;border:1px solid #b8cce6;border-radius:8px}.practicebar label{font-weight:800}.task{background:#eaf3fe;border-left:4px solid #7393d0;padding:9px 11px;border-radius:7px;margin:10px 0;color:#2c4975}.panelhead{min-height:42px;background:#edf2fb;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:.88rem}.panelhead button{font-size:.82rem;padding:3px 8px;border:1px solid #a8bddf;border-radius:5px;background:white;color:#294a83}.panelhead.resulthead{background:#eaf6ef;color:#226554}.tabtitle{font-size:.8rem;color:var(--muted);padding:4px 11px;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.panel textarea{background:#fafcff;min-height:334px;padding:11px;width:100%;display:block;color:#223963;border:0;resize:vertical;font:.94rem/1.55 var(--mono);white-space:pre}.status{min-height:1.5em;color:#256745}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:16px 0 23px}.footer p{margin:4px 0}.demo{padding:30px 0;max-width:680px}.demo img{max-width:100%;height:auto;width:340px}@media(max-width:650px){.wrap{width:calc(100% - 26px)}.hero .wrap{padding:22px 0}.badge-art{display:none}.modebar{padding-top:14px}.chapterbar{margin-top:11px}.lesson{padding:13px 12px}.pair{grid-template-columns:minmax(0,1fr)}.panel textarea{min-height:220px}.labframe iframe{min-height:220px}.brand code{margin-right:5px}}
+</style></head><body>
+<header class="mast"><div class="wrap"><div class="brand"><code>&lt;/&gt;</code>S1 COMPUTER LITERACY</div><a href="#notes">Notes &amp; references</a></div></header>
+<section class="hero" id="hero"><div class="wrap"><div><p>Topic 4</p><h1>Basic HTML Tags</h1><p>Learn what each tag does. See the code and the result. Then try it yourself.</p></div><div class="badge-art" aria-hidden="true"><span>&lt;h1&gt;</span><span>&lt;img&gt;</span></div></div></section>
+<main class="wrap" id="main">
+ <nav class="modebar" aria-label="Lesson mode"><a href="#learn-basics" class="mode" id="learnMode">Learn &amp; see examples</a><a href="#practice-1" class="mode" id="practiceMode">Try it yourself</a></nav>
+ <div id="learn"><nav class="chapterbar" id="chapters" aria-label="Lesson topics"></nav><section id="teach" aria-label="Teaching examples"></section></div>
+ <section id="practice" hidden aria-labelledby="practiceTitle"><h2 class="chaptertitle" id="practiceTitle" tabindex="-1">Try it yourself</h2><p class="chapterhint">Change the HTML and watch the result update.</p><div class="practicebar"><label for="example">Choose an example</label><select id="example"></select></div><p class="task" id="task"></p><div class="pair labframe"><div class="panel"><div class="panelhead"><label for="code">Edit HTML</label><button id="reset">Reset code</button></div><textarea spellcheck="false" autocorrect="off" autocapitalize="none" id="code"></textarea></div><div class="panel result"><div class="panelhead resulthead">Live browser preview</div><div class="tabtitle" id="tabtitle"></div><iframe id="frame" title="Live HTML preview" sandbox="allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div></div><div class="chapterend"><a class="sectionbutton" id="backLearn" href="#learn-basics">Back to the explanation</a></div><p class="status" id="status" role="status"></p></section>
+</main>
+<footer class="footer" id="notes"><div class="wrap"><p>Based on <strong>Topic 4 Basic HTML Tags Notes</strong> (pp. 2–40). Practice examples are newly written for this site.</p><p><a href="https://www.w3schools.com/html/default.asp" target="_blank" rel="noopener noreferrer">W3Schools HTML tutorial</a> · <a href="https://html-online.com/editor/" target="_blank" rel="noopener noreferrer">HTML Online Editor</a></p></div></footer>
+<script>
+'use strict';
+const groups=['Document basics','Headings and layout','Text and fonts','Lists','Images','Hyperlinks','Build a page'];
+const lessons=[
+{g:0,p:'2–8',n:'Your first HTML page',tags:['<html>','<head>','<title>','<body>'],intro:'The title appears in the browser tab. The body is the part you see on the page.',code:'<!doctype html>\n<html>\n  <head>\n    <title>My first web page</title>\n  </head>\n  <body>\n    Hello, world!\n  </body>\n</html>',task:'Change “My first web page” to “My HTML Lab”. Watch the tab title and compare it with the page.'},
+{g:0,p:'4, 9',n:'Opening, closing and nesting',tags:['<b>','</b>','<i>','<br>'],intro:'Tags use angle brackets. When tags are nested, close the last one you opened first.',code:'<p><b>Club news: <i>Robotics Day</i></b></p>\nFirst line<br>Second line',task:'Add a closing </b> after “Club news:” and remove the one at the end. Which words stay bold?'},
+{g:1,p:'10–11',n:'Headings',tags:['<h1>','<h2>','<h3>','<h4>','<h5>','<h6>'],intro:'Use a main heading for the page and smaller heading levels for its sections.',code:'<h1>Heading 1</h1>\n<h2>Heading 2</h2>\n<h3>Heading 3</h3>\n<h4>Heading 4</h4>\n<h5>Heading 5</h5>\n<h6>Heading 6</h6>',task:'Change both <h3> and </h3> to <h1> and </h1>. Compare the size of “Heading 3”.'},
+{g:1,p:'12–13',n:'Paragraphs and line breaks',tags:['<p>','<br>'],intro:'A paragraph starts a separate block. A line break moves to the next line without starting a new paragraph.',code:'<p>The first paragraph.\nStill the first paragraph.</p>\n<p>The second paragraph.</p>\nRoom 204<br>Friday after school',task:'Remove the <br>. Why does “Friday after school” move onto the same line?'},
+{g:1,p:'14–16',n:'Centre, horizontal rules and comments',tags:['<center>','<hr>','<!-- … -->'],intro:'Centre a line, divide two sections, and leave a note that visitors won’t see.',code:'<center>Computer Club</center>\n<hr>\n<!-- Remember to update the date. -->\n<p>Bring your notebook.</p>\n<hr>',task:'Remove <!-- and --> from the comment line. What changes in the preview?'},
+{g:1,p:'29–30',n:'Left, centre and right alignment',tags:['align="left"','align="center"','align="right"'],intro:'Change the align value to move content across the page.',code:'<h3 align="center">Club timetable</h3>\n<p align="left">Left (default)</p>\n<p align="center">Centre</p>\n<p align="right">Right</p>\n<hr width="60%" align="left">',task:'Change the <hr> from align="left" to align="right". Watch where the shorter rule goes.'},
+{g:2,p:'17–19',n:'Style words and numbers',tags:['<b>','<i>','<u>','<sup>','<sub>'],intro:'Formatting tags apply to the text inside them. You can combine styles by nesting the tags.',code:'<p><b>Bold</b>, <i>italic</i>, <u>underlined</u></p>\n<p>Area = 4 cm<sup>2</sup></p>\n<p>Water is H<sub>2</sub>O.</p>\n<p><b><i>Bold and italic</i></b></p>\n<p><i><u>Italic and underlined</u></i></p>',task:'Change <sub>2</sub> to <sup>2</sup> in H₂O to compare positions. Then change it back.'},
+{g:2,p:'20–23, 28',n:'Font size and typeface',tags:['<font>','size','face','color'],intro:'An attribute goes inside the opening tag. It gives the browser an extra instruction about the element.',code:'<p>Default size (3)</p>\n<font size="1">1</font>\n<font size="2">2</font>\n<font size="3">3</font>\n<font size="4">4</font>\n<font size="5">5</font>\n<font size="6">6</font>\n<font size="7">7</font>\n<p><font face="Times">Times</font> / <font face="Arial">Arial</font> / <font face="Courier">Courier</font></p>\n<p><font size="6" face="Times" color="orange">Three attributes</font></p>',task:'On the last line, change size="6" to size="2" and face="Times" to face="Courier".'},
+{g:2,p:'24–28',n:'Named colours and hexadecimal RGB',tags:['color','<body text>','#RRGGBB'],intro:'A six-digit colour code has three pairs: red, green and blue. Each pair ranges from 00 to FF.',code:'<html>\n<body text="#3349AA">\n  <p>Inherits the body text colour.</p>\n  <p><font color="green">Named green</font></p>\n  <p><font color="#008000">The same green in hex</font></p>\n  <p><font color="#00FF00">Full green channel (lime)</font></p>\n</body>\n</html>',task:'Change #008000 to #0000FF or pick a swatch. Which RGB pair changed?'},
+{g:3,p:'31–33',n:'Ordered and unordered lists',tags:['<ol>','<ul>','<li>'],intro:'Use an ordered list when the sequence matters. Use an unordered list for items without a required order.',code:'<h3>Steps</h3>\n<ol>\n  <li>Write the HTML</li>\n  <li>Save the file</li>\n  <li>Open it in a browser</li>\n</ol>\n<h3>Things to bring</h3>\n<ul>\n  <li>Notebook</li>\n  <li>Pencil</li>\n</ul>',task:'Add <li>Ruler</li> inside the unordered list. Does the browser add a bullet?'},
+{g:4,p:'34–35',n:'An image in the background',tags:['<body background>','background'],intro:'A small background image repeats to cover the window. It sits behind the content.',code:'<html>\n<body background="circle.svg">\n  <h2>Computer Club</h2>\n  <p>This small tile repeats behind the text.</p>\n</body>\n</html>',task:'Remove background="circle.svg". Compare the page with and without the repeating background.'},
+{g:4,p:'35',n:'An inline image',tags:['<img>','src','alt'],intro:'An inline image appears in the page content. The src attribute tells the browser which file to display.',code:'<p>Our club logo:</p>\n<img src="robot.svg" alt="A friendly blue robot" width="160">',task:'Change robot.svg to missing.svg. What can you still read when the image does not load?'},
+{g:5,p:'36–37',n:'Text links to a website or a file',tags:['<a>','href'],intro:'What goes between the <a> tags is clickable. The href attribute is the destination.',code:'<p><a href="https://www.w3schools.com/html/">HTML tutorial</a></p>\n<p><a href="club.html">Club page</a></p>\n<p><a href="robot.svg">Logo file</a></p>\n<p><a href="club-notice.txt">Club notice file</a></p>',task:'Change the words “Club page” to “Visit our club”, then click the link. Does its destination change?'},
+{g:5,p:'36',n:'Email links',tags:['href="mailto:…"','<a>'],intro:'A mailto link asks the device to open an email draft. It does not send an email.',code:'<p><a href="mailto:hello@example.com">Email the club</a></p>',task:'Find the address in the code. The example address is for practice only.'},
+{g:5,p:'38–39',n:'Jump to part of the same page',tags:['href="#…"', 'name', 'id'],intro:'A fragment link starts with # and jumps to the matching anchor on the same page.',code:'<p><a href="#example2">Jump to Example 2</a></p>\n<h2 id="example1">Example 1</h2>\n<p>Scroll down to find the second example.</p>\n<br><br><br><br><br><br><br><br>\n<a name="example2"></a>\n<h2>Example 2</h2>\n<p>You reached the target.</p>\n<p><a href="#example1">Back to Example 1</a></p>\n<br><br><br><br><br><br>',task:'Click “Jump to Example 2”, then “Back to Example 1”. Compare href="#example1" with id="example1".'},
+{g:5,p:'36, 40',n:'Make an image clickable',tags:['<a>','<img>','href','src'],intro:'Put an image inside an anchor to make the image a link.',code:'<p>Click the robot to open the club page:</p>\n<a href="club.html">\n  <img src="robot.svg" alt="Visit the Computer Club" width="150">\n</a>',task:'Change src="robot.svg" to src="beach.svg" without changing href. Which part changes?'},
+{g:6,p:'2–40',n:'Build a club page',tags:['<title>','<h1>','<p>','<ul>','<li>','<img>','<a>'],intro:'Use the editor to combine what you have learned into a small page.',code:'<!doctype html>\n<html>\n<head>\n  <title>Computer Club</title>\n</head>\n<body>\n  <!-- Add your page content below. -->\n  <h1>Computer Club</h1>\n</body>\n</html>',task:'Keep the heading, then add a paragraph, a list with two items, an image and a working link.'}
+];
+const art={
+'robot.svg':'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175"><rect width="220" height="175" rx="24" fill="#e9f3ff"/><path d="M110 36V22" stroke="#4054af" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="20" r="7" fill="#ffb95d"/><rect x="45" y="39" width="130" height="91" rx="25" fill="#345ec9"/><rect x="63" y="55" width="94" height="48" rx="14" fill="#eafcf8"/><circle cx="88" cy="76" r="7" fill="#1b365f"/><circle cx="132" cy="76" r="7" fill="#1b365f"/><path d="M101 87q9 8 18 0" stroke="#1b365f" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="39" y="70" width="12" height="28" rx="5" fill="#769aff"/><rect x="169" y="70" width="12" height="28" rx="5" fill="#769aff"/><path d="M70 145h80" stroke="#a6c3f4" stroke-width="6" stroke-linecap="round"/></svg>',
+'beach.svg':'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170"><rect width="260" height="170" rx="18" fill="#ccf0ff"/><circle cx="188" cy="48" r="24" fill="#ffc765"/><path d="M0 98q65-13 130 0t130 0v72H0Z" fill="#63c7d5"/><path d="M0 129q54-18 107 3t153-3v41H0Z" fill="#ffe1a7"/><path d="M48 99q16-7 31 0m103 33q15-5 30-1" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>',
+'circle.svg':'<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76"><rect width="76" height="76" fill="#f1fcfb"/><circle cx="17" cy="17" r="8" fill="#c8e9ef"/><circle cx="53" cy="53" r="9" fill="#e0dafa"/><path d="M49 15h8m-4-4v8M14 52h7m-3.5-3.5v7" stroke="#afd7dc" stroke-width="2"/></svg>'
+};
+const assets=Object.fromEntries(Object.entries(art).map(([name,v])=>[name,'data:image/svg+xml;base64,'+btoa(v)]));
+const web='https://www.w3schools.com/html/';
+const files=['club.html','club-notice.txt',...Object.keys(assets)];
+const sections=[
+{id:'basics',title:'Page structure',hint:'An HTML file is plain text. HTML stands for HyperText Markup Language. Tim Berners-Lee introduced it in 1991.',first:1,entries:[
+['<html>','Wraps the whole HTML document.','<html>\n  <body>Hello, world!</body>\n</html>',68],
+['<head>','Holds information about the page. Its contents are not part of the visible page body.','<head>\n  <title>My first web page</title>\n</head>',52,'The head can hold settings and links to scripts.'],
+['<title>','Sets the name shown in the browser tab.','<head>\n  <title>Computer Club</title>\n</head>\n<body>Hello, world!</body>',66],
+['<body>','Holds what visitors see on the page.','<body>\n  Welcome to Computer Club!\n</body>',66],
+['Opening, closing and nesting','Open with <tag> and close with </tag>. When tags are nested, close the inside tag first.','<p><b><i>Bold and italic</i></b></p>',68,'Most tags come in pairs; <br>, <hr> and <img> are single tags.'],
+['Save and open your file','In Notepad, save the code as index.html, then open it in a browser. A text editor edits the code; the browser shows the result.',null,0,'Use .html or .htm, not .txt. The notes also mention authoring tools such as Dreamweaver and Microsoft Expression Web.']
+]},
+{id:'layout',title:'Headings and layout',hint:'Use these tags to organise what appears on the page.',first:3,entries:[
+['<h1> to <h6>','<h1> is the main heading. Use <h2> for sections, then <h3> to <h6> for deeper levels. Browsers display them at different sizes.','<h1>Heading 1</h1>\n<h2>Heading 2</h2>\n<h3>Heading 3</h3>\n<h4>Heading 4</h4>\n<h5>Heading 5</h5>\n<h6>Heading 6</h6>',242],
+['<p>','Starts a new paragraph, with space above and below it.','<p>First paragraph.</p>\n<p>Second paragraph.</p>',86,'The browser can infer </p> in some situations. Write it anyway so your code is easy to follow.'],
+['<br>','Moves the next text to a new line without starting another paragraph.','Room 204<br>\nFriday after school',67],
+['<center>','Centres everything between the opening and closing tags.','<center>Computer Club</center>',62,'Legacy HTML from the notes. Modern pages use CSS text-align.'],
+['<hr>','Adds a horizontal divider between sections.','Welcome!\n<hr>\nClub news',90],
+['<!-- … -->','Leaves a note in the code that will not appear in the browser.','<!-- This stays in the code. -->\n<p>This is visible.</p>',69],
+['align','Positions headings, paragraphs or a short horizontal rule. Values are left, center and right.','<p align="left">Left</p>\n<p align="center">Centre</p>\n<p align="right">Right</p>\n<hr align="right" width="60%">',123,'Left is the default for ordinary text. The align attribute is legacy.']
+]},
+{id:'text',title:'Text and fonts',hint:'Put the words to be formatted between the opening and closing tags.',first:7,entries:[
+['<b>','Makes text bold.','This is <b>bold</b>.',52],
+['<i>','Makes text italic.','This is <i>italic</i>.',52],
+['<u>','Underlines text.','This is <u>underlined</u>.',52],
+['<sup>','Raises text above the line, as in an exponent.','Area = 4 cm<sup>2</sup>',52],
+['<sub>','Lowers text below the line, as in a chemical formula.','Water is H<sub>2</sub>O.',52],
+['<font> and its attributes','size changes text size (1–7, default 3); face picks a typeface; color changes the text colour. Combine attributes inside the opening tag.','<font size="1">Small</font>\n<font size="7">Large</font>\n<p><font face="Courier">Courier</font></p>\n<font size="5" face="Times"\n      color="orange">Combined</font>',137,'Write attributes as name="value". The typeface must be available on the device. <font> is legacy.'],
+['Named and hex colours','Write a colour name or #RRGGBB. Each pair controls red, green or blue, from 00 to FF (0 to 255).','<body text="#3349AA">\n<p>Default body text</p>\n<font color="green">Named green</font><br>\n<font color="#008000">Same colour</font>\n</body>',98,'#FF0000 red, #FFFF00 yellow, #0000FF blue, #000000 black, #FFFFFF white. #00FF00 has full green intensity (named lime). <font color> overrides the body text colour.']
+]},
+{id:'lists',title:'Lists',hint:'The browser adds the numbers or bullets for you.',first:10,entries:[
+['<ol>','Starts an ordered list. Use it when the order matters.','<ol>\n  <li>Write the code</li>\n  <li>Save the file</li>\n</ol>',86],
+['<ul>','Starts an unordered list, which uses bullets.','<ul>\n  <li>Notebook</li>\n  <li>Pencil</li>\n</ul>',86],
+['<li>','Defines one item inside either <ol> or <ul>.','<ul>\n  <li>This is one item.</li>\n</ul>',67]
+]},
+{id:'images',title:'Images',hint:'Show an image in the page, or use it as the background.',first:11,entries:[
+['<img>','Shows an image in the page. src names the image file; alt describes it if it cannot be seen.','<img src="robot.svg"\n     alt="A blue robot" width="125">',121,'<img> is a single tag. An image can use a relative filename when it is saved in the same folder.'],
+['<body background>','Places an image behind the page. A small image repeats to fill the available space.','<body background="circle.svg">\n  <h3>Club news</h3>\n  <p>The tile repeats.</p>\n</body>',99,'This is legacy HTML. Pick a quiet background so text stays readable.']
+]},
+{id:'links',title:'Hyperlinks',hint:'Put a clickable label or image inside <a>, then use href to say where it goes.',first:13,entries:[
+['<a> and href','Link to a website with its web address, or to another page or file with its filename.','<a href="https://www.w3schools.com/html/">\n  HTML tutorial\n</a><br>\n<a href="club.html">Club page</a><br>\n<a href="robot.svg">Logo file</a><br>\n<a href="club-notice.txt">Club notice</a>',118],
+['mailto:','Asks the device to open an email draft. It does not send the email.','<a href="mailto:hello@example.com">\n  Email the club\n</a>',56,'An email address looks like name@example.com. The address shown is for practice only.'],
+['href="#…"','Jumps to a named point on the same page. The # goes in href, not in the target name.','<a href="#news">Jump to Club News</a>\n<br><br><br><br>\n<a name="news"></a>\n<h3>Club News</h3>\n<p>See you on Friday.</p>',146,'The notes show <a name="news"></a>. Modern HTML normally uses id="news" on the target, such as a heading.'],
+['<a> with <img>','Makes the picture clickable. src is the picture to show; href is where the click takes you.','<a href="club.html">\n  <img src="robot.svg"\n       alt="Visit Computer Club" width="120">\n</a>',115]
+]}];
+const $=id=>document.getElementById(id), code=$('code');
+const HTML=new Set('h1 h2 h3 h4 h5 h6 p br center hr b i u sup sub font ol ul li img a div span strong em'.split(' '));
+const DROP=new Set('script style iframe object embed link base form template svg math video audio canvas input button textarea select meta'.split(' '));
+const ATTR=new Set('id name align width height size face color alt'.split(' '));
+const parse=str=>new DOMParser().parseFromString(str,'text/html');
+function dest(raw,doc){
+ if(!raw)return '';
+ if(raw.startsWith('#'))return [...doc.querySelectorAll('[id],a[name]')].some(a=>a.id===raw.slice(1)||a.getAttribute('name')===raw.slice(1))?raw:'';
+ if(files.includes(raw))return new URL('?demo='+encodeURIComponent(raw),location.href).href;
+ return raw===web||raw==='mailto:hello@example.com'?raw:'';
+}
+function render(str){
+ const d=parse(str),out=document.implementation.createHTMLDocument(), title=d.title.trim();
+ const add=(n,p)=>{
+  if(n.nodeType===3){p.append(out.createTextNode(n.textContent));return;}
+  if(n.nodeType!==1||DROP.has(n.localName))return;
+  const t=n.localName;
+  if(!HTML.has(t)){for(const c of n.childNodes)add(c,p);return;}
+  const e=out.createElement(t);
+  for(const a of n.attributes)if(ATTR.has(a.name))e.setAttribute(a.name,a.value);
+  if(t==='img'){const k=n.getAttribute('src');e.setAttribute('src',Object.hasOwn(assets,k)?assets[k]:'data:image/png;base64,invalid');}
+  if(t==='a'){
+   const href=dest(n.getAttribute('href'),d);
+   if(href){e.setAttribute('href',href);if(!href.startsWith('#')){e.target='_blank';e.rel='noopener noreferrer';}}
+  }
+  p.append(e);for(const ch of n.childNodes)add(ch,e);
+ };
+ for(const n of d.body.childNodes)add(n,out.body);
+ if(d.body.hasAttribute('text'))out.body.setAttribute('text',d.body.getAttribute('text'));
+ const tile=d.body.getAttribute('background');if(Object.hasOwn(assets,tile))out.body.setAttribute('background',assets[tile]);
+ const m=out.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'";out.head.prepend(m);
+ const style=out.createElement('style');style.textContent='body{margin:12px;overflow-wrap:anywhere}img{max-width:100%;height:auto}h1,h2,h3,h4,h5,h6,p{margin-block:0.48em}a:focus{outline:2px solid #3159ac}';out.head.append(style);
+ out.title=title;return {title,html:'<!doctype html>'+out.documentElement.outerHTML};
+}
+const node=(tag,text,cl)=>{const x=document.createElement(tag);if(text!==null&&text!==undefined)x.textContent=text;if(cl)x.className=cl;return x;};
+function link(text,href,cl){const a=node('a',text,cl);a.href=href;return a;}
+function show(frame,html){const old=frame.dataset.preview;const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));frame.src=url;frame.dataset.preview=url;if(old)URL.revokeObjectURL(old);}
+let current=0,timer;const drafts=new Map();
+function lessonCard([tag,usage,snippet,h,note]){
+ const a=node('article',null,'lesson'), title=node('h3');title.append(node('code',tag));a.append(title,node('p',usage));
+ if(snippet){
+  const pair=node('div',null,'pair'),left=node('div',null,'sample-code'),right=node('div',null,'result'),sample=render(snippet);
+  left.append(node('span','Example code','label'),node('pre',snippet));
+  right.append(node('span',sample.title?'Browser tab: '+sample.title:'Browser result','label'));
+  if(tag!=='<head>'){const f=node('iframe');f.title='Browser result for '+tag;f.style.height=h+'px';f.sandbox='allow-popups allow-popups-to-escape-sandbox';f.referrerPolicy='no-referrer';right.append(f);show(f,sample.html);}else right.append(node('div','The page body stays blank.','tabtitle'));
+  pair.append(left,right);a.append(pair);
+ }
+ if(note)a.append(node('p',note,'note'));
+ return a;
+}
+function learn(i){
+ $('learn').hidden=false;$('practice').hidden=true;
+ $('learnMode').setAttribute('aria-current','page');$('practiceMode').removeAttribute('aria-current');
+ $('chapters').replaceChildren(...sections.map((s,k)=>{const a=link(s.title,'#learn-'+s.id,'chip');if(k===i)a.setAttribute('aria-current','page');return a;}));
+ const s=sections[i], box=$('teach');
+ for(const f of box.querySelectorAll('iframe'))URL.revokeObjectURL(f.dataset.preview);
+ const head=node('h2',s.title,'chaptertitle');head.id='topicTitle';head.tabIndex=-1;
+ box.replaceChildren(head,node('p',s.hint,'chapterhint'),...s.entries.map(lessonCard));
+ const end=node('div',null,'chapterend');end.append(link('Practise this topic','#practice-'+s.first,'sectionbutton primary'));
+ if(i+1<sections.length)end.append(link('Next topic: '+sections[i+1].title,'#learn-'+sections[i+1].id,'sectionbutton'));
+ box.append(end);
+}
+function refresh(){const r=render(code.value);$('tabtitle').textContent='Tab title: '+(r.title||'Untitled');show($('frame'),r.html);}
+function practise(i){
+ const result=$('practice');$('learn').hidden=true;result.hidden=false;
+ $('practiceMode').setAttribute('aria-current','page');$('learnMode').removeAttribute('aria-current');
+ current=i;const l=lessons[i];$('example').value=String(i);
+ $('task').textContent=l.task;code.value=drafts.get(i)??l.code;$('status').textContent='';
+ const g=l.g<sections.length?l.g:0;$('backLearn').href='#learn-'+sections[g].id;
+ clearTimeout(timer);refresh();
+}
+function route(focus=true){
+ const h=location.hash,q=h.match(/^#practice-(\d+)$/);
+ if(q){const n=Math.max(0,Math.min(lessons.length-1,Number(q[1])-1));practise(n);if(focus){$('practiceTitle').focus({preventScroll:true});$('main').scrollIntoView();}return;}
+ const id=h.startsWith('#learn-')?h.slice(7):'basics';
+ const i=Math.max(0,sections.findIndex(s=>s.id===id));learn(i);
+ if(focus&&h.startsWith('#learn-')){$('topicTitle').focus({preventScroll:true});$('main').scrollIntoView();}
+}
+function demoPage(d){
+ $('hero').hidden=true;const main=$('main'),a=node('article',null,'demo');
+ a.append(node('p','DEMO LINK DESTINATION','kicker'),node('h1',d==='club.html'?'Computer Club':d==='club-notice.txt'?'Club notice':d));
+ if(Object.hasOwn(assets,d)){const img=node('img');img.src=assets[d];img.alt='Example graphic';a.append(img);}
+ else a.append(node('p',d==='club.html'?'You opened the sample club page.':'You opened the sample club notice.'));
+ a.append(node('p','The example link used '+d+' as its destination.'),link('Back to the HTML lesson',new URL(location.pathname,location.href).href+'#learn-links','sectionbutton'));
+ main.replaceChildren(a);document.title='Demo destination | Basic HTML Tags';
+}
+const demo=new URLSearchParams(location.search).get('demo');
+if(demo&&files.includes(demo))demoPage(demo);else{
+ const opts=$('example');lessons.forEach((l,i)=>{const o=node('option',l.n);o.value=i;opts.append(o);});
+ opts.addEventListener('change',()=>{location.hash='practice-'+(Number(opts.value)+1);});
+ code.addEventListener('input',()=>{drafts.set(current,code.value);$('status').textContent='';clearTimeout(timer);timer=setTimeout(refresh,110);});
+ $('reset').addEventListener('click',()=>{clearTimeout(timer);drafts.delete(current);code.value=lessons[current].code;refresh();$('status').textContent='Example reset.';});
+ window.addEventListener('hashchange',()=>{if(location.hash!=='#notes')route();});route(false);
+}
+</script></body></html>
