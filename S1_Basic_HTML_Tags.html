@@ -5,13 +5,24 @@
 <title>Basic HTML Tags | S1 Computer Literacy</title>
 <style>
 :root{--ink:#1c2d48;--muted:#496278;--blue:#244aa2;--mint:#e5f4ef;--line:#dce4ef;--light:#f7faff;--mono:Consolas,"SFMono-Regular",monospace}*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:16px/1.55 "Trebuchet MS",system-ui,sans-serif}button,select,textarea{font:inherit}a{color:var(--blue)}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4d74d2;outline-offset:3px}.wrap{width:min(1050px,calc(100% - 48px));margin:auto}.mast{background:#fff;border-bottom:1px solid var(--line)}.mast .wrap{height:57px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:.87rem;font-weight:800;letter-spacing:.05em;color:#3c527a}.brand code{display:inline-block;background:#eaf0ff;color:#3357a3;padding:4px 9px;margin-right:8px;border-radius:7px}.mast a{font-size:.86rem}.hero{background:linear-gradient(110deg,#e8f4ff,#f1ebff);background-image:linear-gradient(110deg,#e8f4ffe0,#f1ebffe0),repeating-linear-gradient(0deg,transparent 0 21px,#8aadd2 22px),repeating-linear-gradient(90deg,transparent 0 21px,#8aadd2 22px)}.hero .wrap{padding:37px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:28px}.hero h1{font-size:clamp(2.35rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.065em;margin:4px 0 8px}.hero p{margin:0;color:var(--muted)}.hero p:first-child,.kicker{color:#36558a;text-transform:uppercase;letter-spacing:.1em;font-size:.83rem;font-weight:800;margin:0}.badge-art{display:flex;gap:13px;transform:rotate(-4deg);font-family:var(--mono);font-size:1.32rem;font-weight:800}.badge-art span{white-space:nowrap;border-radius:12px;padding:10px 13px;background:#fff;color:#3357a3;box-shadow:0 7px 18px #303b7018}.badge-art span:nth-child(2){background:#e8f9ec;color:#236456;transform:rotate(10deg)}.modebar{padding-top:23px;display:flex;gap:8px;flex-wrap:wrap}.mode{background:#fff;color:#284980;border:1px solid #c7d5ed;border-radius:9px;padding:9px 16px;font-weight:800;text-decoration:none}.mode[aria-current="page"]{background:#244aa2;color:#fff;border-color:#244aa2}.chapterbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:12px 0;border-block:1px solid var(--line)}.chip{color:#405978;background:white;border:1px solid #d2dfef;border-radius:999px;padding:6px 11px;font-size:.88rem;font-weight:750;text-decoration:none}.chip[aria-current="page"]{color:#18448e;border-color:#a8bce2;background:#e5efff}.chaptertitle{margin:26px 0 8px;font-size:clamp(1.85rem,4vw,2.75rem);letter-spacing:-.035em;line-height:1.1}.chapterhint{color:var(--muted);margin:0 0 17px}.lesson{margin:0 0 15px;padding:18px 20px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 3px 13px #2f587505}.lesson h3{font-size:1.22rem;line-height:1.24;margin:0 0 5px}.lesson h3 code{color:#244aa2;font-family:var(--mono);font-size:1.05em}.lesson>p{margin:0 0 13px;color:var(--muted)}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border:1px solid #d9e3f0;border-radius:9px}.sample-code,.result{min-width:0;font-family:var(--mono)}.sample-code{background:#edf2fb;padding:10px 12px}.sample-code pre{margin:4px 0 0;overflow:auto;font: .91rem/1.55 var(--mono);color:#223963}.label{display:block;color:#435d89;font:800 .77rem/1.3 "Trebuchet MS",system-ui,sans-serif;letter-spacing:.055em;text-transform:uppercase}.result .label{background:#eaf6ef;padding:10px 12px;color:#226554}.result iframe{display:block;border:0;width:100%;background:#fff}.labframe{margin:12px 0 0}.labframe iframe{width:100%;min-height:305px;flex:1}.panel{min-width:0;display:flex;flex-direction:column}.sectionbutton{border:1px solid #b8cae6;border-radius:9px;background:#fff;color:#24447e;padding:8px 13px;font-weight:750;text-decoration:none}.sectionbutton.primary{background:#244aa2;border-color:#244aa2;color:white}.chapterend{display:flex;gap:9px;flex-wrap:wrap;margin:19px 0 32px}.note{font-size:.92rem!important;border-left:3px solid #b2c6ef;padding-left:9px;margin:12px 0 0!important}.practicebar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.practicebar select{max-width:100%;background:#fff;color:var(--ink);padding:8px 30px 8px 10px;border:1px solid #b8cce6;border-radius:8px}.practicebar label{font-weight:800}.task{background:#eaf3fe;border-left:4px solid #7393d0;padding:9px 11px;border-radius:7px;margin:10px 0;color:#2c4975}.panelhead{min-height:42px;background:#edf2fb;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:.88rem}.panelhead button{font-size:.82rem;padding:3px 8px;border:1px solid #a8bddf;border-radius:5px;background:white;color:#294a83}.panelhead.resulthead{background:#eaf6ef;color:#226554}.tabtitle{font-size:.8rem;color:var(--muted);padding:4px 11px;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.panel textarea{background:#fafcff;min-height:334px;padding:11px;width:100%;display:block;color:#223963;border:0;resize:vertical;font:.94rem/1.55 var(--mono);white-space:pre}.status{min-height:1.5em;color:#256745}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:16px 0 23px}.footer p{margin:4px 0}.demo{padding:30px 0;max-width:680px}.demo img{max-width:100%;height:auto;width:340px}@media(max-width:650px){.wrap{width:calc(100% - 26px)}.hero .wrap{padding:22px 0}.badge-art{display:none}.modebar{padding-top:14px}.chapterbar{margin-top:11px}.lesson{padding:13px 12px}.pair{grid-template-columns:minmax(0,1fr)}.panel textarea{min-height:220px}.labframe iframe{min-height:220px}.brand code{margin-right:5px}}
+
+.syntax-tag{color:#193d99}.syntax-tag.layout{color:#9c234b}.syntax-tag.format{color:#683095}.syntax-tag.list{color:#206437}.syntax-tag.media{color:#006561}.syntax-tag.link{color:#954217}
+.syntax-attr{color:#8b4708}.syntax-value{color:#196548}.syntax-comment{color:#536279;font-style:italic}
+.sample-code .syntax-tag{font-weight:800}.lesson h3 code{background:#e8efff;padding:3px 7px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.editor-stack{position:relative;flex:1;min-width:0;background:#fafcff}
+.editor-stack pre,.editor-stack textarea{font: .94rem/1.55 var(--mono);letter-spacing:normal;tab-size:2;white-space:pre;overflow:auto;margin:0;padding:11px;border:0;width:100%;box-sizing:border-box;word-spacing:normal}
+.editor-stack pre{position:absolute;inset:0;height:100%;pointer-events:none;color:#223963;background:#fafcff}
+.editor-stack pre .syntax-comment{font-style:normal}
+.editor-stack textarea{position:relative;background:transparent;color:transparent;caret-color:#172947;outline-offset:-3px;resize:none}
+.editor-stack textarea::selection{color:transparent;background:#9ebdef72}
+@media(forced-colors:active){.editor-stack pre{visibility:hidden}.editor-stack textarea,.editor-stack textarea::selection{color:CanvasText}}
 </style></head><body>
 <header class="mast"><div class="wrap"><div class="brand"><code>&lt;/&gt;</code>S1 COMPUTER LITERACY</div><a href="#notes">Notes &amp; references</a></div></header>
 <section class="hero" id="hero"><div class="wrap"><div><p>Topic 4</p><h1>Basic HTML Tags</h1><p>Learn what each tag does. See the code and the result. Then try it yourself.</p></div><div class="badge-art" aria-hidden="true"><span>&lt;h1&gt;</span><span>&lt;img&gt;</span></div></div></section>
 <main class="wrap" id="main">
  <nav class="modebar" aria-label="Lesson mode"><a href="#learn-basics" class="mode" id="learnMode">Learn &amp; see examples</a><a href="#practice-1" class="mode" id="practiceMode">Try it yourself</a></nav>
  <div id="learn"><nav class="chapterbar" id="chapters" aria-label="Lesson topics"></nav><section id="teach" aria-label="Teaching examples"></section></div>
- <section id="practice" hidden aria-labelledby="practiceTitle"><h2 class="chaptertitle" id="practiceTitle" tabindex="-1">Try it yourself</h2><p class="chapterhint">Change the HTML and watch the result update.</p><div class="practicebar"><label for="example">Choose an example</label><select id="example"></select></div><p class="task" id="task"></p><div class="pair labframe"><div class="panel"><div class="panelhead"><label for="code">Edit HTML</label><button id="reset">Reset code</button></div><textarea spellcheck="false" autocorrect="off" autocapitalize="none" id="code"></textarea></div><div class="panel result"><div class="panelhead resulthead">Live browser preview</div><div class="tabtitle" id="tabtitle"></div><iframe id="frame" title="Live HTML preview" sandbox="allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div></div><div class="chapterend"><a class="sectionbutton" id="backLearn" href="#learn-basics">Back to the explanation</a></div><p class="status" id="status" role="status"></p></section>
+ <section id="practice" hidden aria-labelledby="practiceTitle"><h2 class="chaptertitle" id="practiceTitle" tabindex="-1">Try it yourself</h2><p class="chapterhint">Change the HTML and watch the result update.</p><div class="practicebar"><label for="example">Choose an example</label><select id="example"></select></div><p class="task" id="task"></p><div class="pair labframe"><div class="panel"><div class="panelhead"><label for="code">Edit HTML</label><button id="reset">Reset code</button></div><div class="editor-stack"><pre id="paint" aria-hidden="true"></pre><textarea spellcheck="false" autocorrect="off" autocapitalize="none" wrap="off" id="code"></textarea></div></div><div class="panel result"><div class="panelhead resulthead">Live browser preview</div><div class="tabtitle" id="tabtitle"></div><iframe id="frame" title="Live HTML preview" sandbox="allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div></div><div class="chapterend"><a class="sectionbutton" id="backLearn" href="#learn-basics">Back to the explanation</a></div><p class="status" id="status" role="status"></p></section>
 </main>
 <footer class="footer" id="notes"><div class="wrap"><p>Based on <strong>Topic 4 Basic HTML Tags Notes</strong> (pp. 2–40). Practice examples are newly written for this site.</p><p><a href="https://www.w3schools.com/html/default.asp" target="_blank" rel="noopener noreferrer">W3Schools HTML tutorial</a> · <a href="https://html-online.com/editor/" target="_blank" rel="noopener noreferrer">HTML Online Editor</a></p></div></footer>
 <script>
@@ -123,12 +134,46 @@ function render(str){
 const node=(tag,text,cl)=>{const x=document.createElement(tag);if(text!==null&&text!==undefined)x.textContent=text;if(cl)x.className=cl;return x;};
 function link(text,href,cl){const a=node('a',text,cl);a.href=href;return a;}
 function show(frame,html){const old=frame.dataset.preview;const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));frame.src=url;frame.dataset.preview=url;if(old)URL.revokeObjectURL(old);}
+const tagGroups={
+ structure:new Set('html head title body'.split(' ')),
+ layout:new Set('h1 h2 h3 h4 h5 h6 p br center hr div span'.split(' ')),
+ format:new Set('b i u sup sub font strong em'.split(' ')),
+ list:new Set('ol ul li'.split(' ')),
+ media:new Set('img'.split(' ')),
+ link:new Set('a'.split(' '))
+};
+function highlight(target,source){
+ const fragment=document.createDocumentFragment();
+ const text=value=>{if(value)fragment.append(document.createTextNode(value));};
+ const span=(value,cl)=>{if(value)fragment.append(node('span',value,cl));};
+ const token=/<!--[\s\S]*?(?:-->|$)|<!doctype\b[^>]*>|<\/?[a-z][\w:-]*(?=\s|\/?>|$)(?:"[^"]*"|'[^']*'|[^<>"'])*>?/gi;
+ let pos=0;
+ for(const m of source.matchAll(token)){
+   text(source.slice(pos,m.index));
+   const raw=m[0];pos=m.index+raw.length;
+   if(raw.startsWith('<!--')){span(raw,'syntax-comment');continue;}
+   if(/^<!doctype/i.test(raw)){span(raw,'syntax-tag structure');continue;}
+   const start=raw.match(/^<\/?([a-z][\w:-]*)/i);
+   const name=start[1].toLowerCase();
+   const category=Object.keys(tagGroups).find(k=>tagGroups[k].has(name))||'structure';
+   const cl='syntax-tag '+category;
+   span(start[0],cl);
+   const tail=raw.slice(start[0].length),end=tail.match(/\/?>$/)?.[0]||'',attrs=tail.slice(0,tail.length-end.length),att=/(\s+)([^\s=/>]+)(?:(\s*=\s*)("[^"]*"|'[^']*'|[^\s>]+))?/g;
+   let aPos=0;
+   for(const a of attrs.matchAll(att)){text(attrs.slice(aPos,a.index));text(a[1]);span(a[2],'syntax-attr');text(a[3]);span(a[4],'syntax-value');aPos=a.index+a[0].length;}
+   text(attrs.slice(aPos));span(end,cl);
+ }
+ text(source.slice(pos));target.replaceChildren(fragment);
+}
+function alignColor(){const p=$('paint');p.scrollTop=code.scrollTop;p.scrollLeft=code.scrollLeft;}
+function paintCode(){highlight($('paint'),code.value+'\n');alignColor();}
+
 let current=0,timer;const drafts=new Map();
 function lessonCard([tag,usage,snippet,h,note]){
  const a=node('article',null,'lesson'), title=node('h3');title.append(node('code',tag));a.append(title,node('p',usage));
  if(snippet){
   const pair=node('div',null,'pair'),left=node('div',null,'sample-code'),right=node('div',null,'result'),sample=render(snippet);
-  left.append(node('span','Example code','label'),node('pre',snippet));
+  const sampleCode=node('pre');highlight(sampleCode,snippet);left.append(node('span','Example code','label'),sampleCode);
   right.append(node('span',sample.title?'Browser tab: '+sample.title:'Browser result','label'));
   if(tag!=='<head>'){const f=node('iframe');f.title='Browser result for '+tag;f.style.height=h+'px';f.sandbox='allow-popups allow-popups-to-escape-sandbox';f.referrerPolicy='no-referrer';right.append(f);show(f,sample.html);}else right.append(node('div','The page body stays blank.','tabtitle'));
   pair.append(left,right);a.append(pair);
@@ -148,7 +193,7 @@ function learn(i){
  if(i+1<sections.length)end.append(link('Next topic: '+sections[i+1].title,'#learn-'+sections[i+1].id,'sectionbutton'));
  box.append(end);
 }
-function refresh(){const r=render(code.value);$('tabtitle').textContent='Tab title: '+(r.title||'Untitled');show($('frame'),r.html);}
+function refresh(){paintCode();const r=render(code.value);$('tabtitle').textContent='Tab title: '+(r.title||'Untitled');show($('frame'),r.html);}
 function practise(i){
  const result=$('practice');$('learn').hidden=true;result.hidden=false;
  $('practiceMode').setAttribute('aria-current','page');$('learnMode').removeAttribute('aria-current');
@@ -176,7 +221,8 @@ const demo=new URLSearchParams(location.search).get('demo');
 if(demo&&files.includes(demo))demoPage(demo);else{
  const opts=$('example');lessons.forEach((l,i)=>{const o=node('option',l.n);o.value=i;opts.append(o);});
  opts.addEventListener('change',()=>{location.hash='practice-'+(Number(opts.value)+1);});
- code.addEventListener('input',()=>{drafts.set(current,code.value);$('status').textContent='';clearTimeout(timer);timer=setTimeout(refresh,110);});
+ code.addEventListener('scroll',alignColor);
+ code.addEventListener('input',()=>{paintCode();drafts.set(current,code.value);$('status').textContent='';clearTimeout(timer);timer=setTimeout(refresh,110);});
  $('reset').addEventListener('click',()=>{clearTimeout(timer);drafts.delete(current);code.value=lessons[current].code;refresh();$('status').textContent='Example reset.';});
  window.addEventListener('hashchange',()=>{if(location.hash!=='#notes')route();});route(false);
 }
