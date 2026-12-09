@@ -6,9 +6,43 @@
 <style>
 :root{--ink:#1c2d48;--muted:#496278;--blue:#244aa2;--mint:#e5f4ef;--line:#dce4ef;--light:#f7faff;--mono:Consolas,"SFMono-Regular",monospace}*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:16px/1.55 "Trebuchet MS",system-ui,sans-serif}button,select,textarea{font:inherit}a{color:var(--blue)}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4d74d2;outline-offset:3px}.wrap{width:min(1050px,calc(100% - 48px));margin:auto}.mast{background:#fff;border-bottom:1px solid var(--line)}.mast .wrap{height:57px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:.87rem;font-weight:800;letter-spacing:.05em;color:#3c527a}.brand code{display:inline-block;background:#eaf0ff;color:#3357a3;padding:4px 9px;margin-right:8px;border-radius:7px}.mast a{font-size:.86rem}.hero{background:linear-gradient(110deg,#e8f4ff,#f1ebff);background-image:linear-gradient(110deg,#e8f4ffe0,#f1ebffe0),repeating-linear-gradient(0deg,transparent 0 21px,#8aadd2 22px),repeating-linear-gradient(90deg,transparent 0 21px,#8aadd2 22px)}.hero .wrap{padding:37px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:28px}.hero h1{font-size:clamp(2.35rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.065em;margin:4px 0 8px}.hero p{margin:0;color:var(--muted)}.hero p:first-child,.kicker{color:#36558a;text-transform:uppercase;letter-spacing:.1em;font-size:.83rem;font-weight:800;margin:0}.badge-art{display:flex;gap:13px;transform:rotate(-4deg);font-family:var(--mono);font-size:1.32rem;font-weight:800}.badge-art span{white-space:nowrap;border-radius:12px;padding:10px 13px;background:#fff;color:#3357a3;box-shadow:0 7px 18px #303b7018}.badge-art span:nth-child(2){background:#e8f9ec;color:#236456;transform:rotate(10deg)}.modebar{padding-top:23px;display:flex;gap:8px;flex-wrap:wrap}.mode{background:#fff;color:#284980;border:1px solid #c7d5ed;border-radius:9px;padding:9px 16px;font-weight:800;text-decoration:none}.mode[aria-current="page"]{background:#244aa2;color:#fff;border-color:#244aa2}.chapterbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:12px 0;border-block:1px solid var(--line)}.chip{color:#405978;background:white;border:1px solid #d2dfef;border-radius:999px;padding:6px 11px;font-size:.88rem;font-weight:750;text-decoration:none}.chip[aria-current="page"]{color:#18448e;border-color:#a8bce2;background:#e5efff}.chaptertitle{margin:26px 0 8px;font-size:clamp(1.85rem,4vw,2.75rem);letter-spacing:-.035em;line-height:1.1}.chapterhint{color:var(--muted);margin:0 0 17px}.lesson{margin:0 0 15px;padding:18px 20px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 3px 13px #2f587505}.lesson h3{font-size:1.22rem;line-height:1.24;margin:0 0 5px}.lesson h3 code{color:#244aa2;font-family:var(--mono);font-size:1.05em}.lesson>p{margin:0 0 13px;color:var(--muted)}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border:1px solid #d9e3f0;border-radius:9px}.sample-code,.result{min-width:0;font-family:var(--mono)}.sample-code{background:#edf2fb;padding:10px 12px}.sample-code pre{margin:4px 0 0;overflow:auto;font: .91rem/1.55 var(--mono);color:#223963}.label{display:block;color:#435d89;font:800 .77rem/1.3 "Trebuchet MS",system-ui,sans-serif;letter-spacing:.055em;text-transform:uppercase}.result .label{background:#eaf6ef;padding:10px 12px;color:#226554}.result iframe{display:block;border:0;width:100%;background:#fff}.labframe{margin:12px 0 0}.labframe iframe{width:100%;min-height:305px;flex:1}.panel{min-width:0;display:flex;flex-direction:column}.sectionbutton{border:1px solid #b8cae6;border-radius:9px;background:#fff;color:#24447e;padding:8px 13px;font-weight:750;text-decoration:none}.sectionbutton.primary{background:#244aa2;border-color:#244aa2;color:white}.chapterend{display:flex;gap:9px;flex-wrap:wrap;margin:19px 0 32px}.note{font-size:.92rem!important;border-left:3px solid #b2c6ef;padding-left:9px;margin:12px 0 0!important}.practicebar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.practicebar select{max-width:100%;background:#fff;color:var(--ink);padding:8px 30px 8px 10px;border:1px solid #b8cce6;border-radius:8px}.practicebar label{font-weight:800}.task{background:#eaf3fe;border-left:4px solid #7393d0;padding:9px 11px;border-radius:7px;margin:10px 0;color:#2c4975}.panelhead{min-height:42px;background:#edf2fb;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:.88rem}.panelhead button{font-size:.82rem;padding:3px 8px;border:1px solid #a8bddf;border-radius:5px;background:white;color:#294a83}.panelhead.resulthead{background:#eaf6ef;color:#226554}.tabtitle{font-size:.8rem;color:var(--muted);padding:4px 11px;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.panel textarea{background:#fafcff;min-height:334px;padding:11px;width:100%;display:block;color:#223963;border:0;resize:vertical;font:.94rem/1.55 var(--mono);white-space:pre}.status{min-height:1.5em;color:#256745}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:16px 0 23px}.footer p{margin:4px 0}.demo{padding:30px 0;max-width:680px}.demo img{max-width:100%;height:auto;width:340px}@media(max-width:650px){.wrap{width:calc(100% - 26px)}.hero .wrap{padding:22px 0}.badge-art{display:none}.modebar{padding-top:14px}.chapterbar{margin-top:11px}.lesson{padding:13px 12px}.pair{grid-template-columns:minmax(0,1fr)}.panel textarea{min-height:220px}.labframe iframe{min-height:220px}.brand code{margin-right:5px}}
 
-.syntax-tag{color:#193d99}.syntax-tag.layout{color:#9c234b}.syntax-tag.format{color:#683095}.syntax-tag.list{color:#206437}.syntax-tag.media{color:#006561}.syntax-tag.link{color:#954217}
-.syntax-attr{color:#8b4708}.syntax-value{color:#196548}.syntax-comment{color:#536279;font-style:italic}
-.sample-code .syntax-tag{font-weight:800}.lesson h3 code{background:#e8efff;padding:3px 7px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* Each tag has a consistent ink and tint in the lesson and the editor. */
+.syntax-tag{--tag-ink:#35536E;--tag-bg:#E6EDF5;color:var(--tag-ink);background-color:var(--tag-bg);border-radius:.19em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.syntax-tag[data-tag="html"]{--tag-ink:#1747A6;--tag-bg:#DCE8FF}
+.syntax-tag[data-tag="head"]{--tag-ink:#5940A1;--tag-bg:#ECE5FF}
+.syntax-tag[data-tag="title"]{--tag-ink:#A32360;--tag-bg:#FBE2F0}
+.syntax-tag[data-tag="body"]{--tag-ink:#006357;--tag-bg:#D5F1E8}
+.syntax-tag[data-tag="h1"]{--tag-ink:#A12924;--tag-bg:#FAE2DD}
+.syntax-tag[data-tag="h2"]{--tag-ink:#94410A;--tag-bg:#FFEBCE}
+.syntax-tag[data-tag="h3"]{--tag-ink:#6C5000;--tag-bg:#FAF0BD}
+.syntax-tag[data-tag="h4"]{--tag-ink:#446017;--tag-bg:#EBF3C9}
+.syntax-tag[data-tag="h5"]{--tag-ink:#175B42;--tag-bg:#DBF2DE}
+.syntax-tag[data-tag="h6"]{--tag-ink:#156173;--tag-bg:#D8F2F7}
+.syntax-tag[data-tag="p"]{--tag-ink:#244F83;--tag-bg:#E0ECFF}
+.syntax-tag[data-tag="br"]{--tag-ink:#87328B;--tag-bg:#F3DFF9}
+.syntax-tag[data-tag="center"]{--tag-ink:#6C4529;--tag-bg:#F6E5D7}
+.syntax-tag[data-tag="hr"]{--tag-ink:#983651;--tag-bg:#FADEE7}
+.syntax-tag[data-tag="b"]{--tag-ink:#852E17;--tag-bg:#FBE2D5}
+.syntax-tag[data-tag="i"]{--tag-ink:#3D5689;--tag-bg:#E8EEFF}
+.syntax-tag[data-tag="u"]{--tag-ink:#83550D;--tag-bg:#F9E7BE}
+.syntax-tag[data-tag="sup"]{--tag-ink:#005B87;--tag-bg:#D9F2FF}
+.syntax-tag[data-tag="sub"]{--tag-ink:#5D3183;--tag-bg:#F0E4FF}
+.syntax-tag[data-tag="font"]{--tag-ink:#356224;--tag-bg:#E5F4D9}
+.syntax-tag[data-tag="ol"]{--tag-ink:#6B3CAA;--tag-bg:#EDE0FF}
+.syntax-tag[data-tag="ul"]{--tag-ink:#007073;--tag-bg:#D4F4F3}
+.syntax-tag[data-tag="li"]{--tag-ink:#993846;--tag-bg:#FFE1E3}
+.syntax-tag[data-tag="img"]{--tag-ink:#3B632C;--tag-bg:#DFF3D2}
+.syntax-tag[data-tag="a"]{--tag-ink:#903B09;--tag-bg:#FFE7D4}
+.syntax-tag[data-tag="div"]{--tag-ink:#31536F;--tag-bg:#DDECF7}
+.syntax-tag[data-tag="span"]{--tag-ink:#77472D;--tag-bg:#F9E4D8}
+.syntax-tag[data-tag="strong"]{--tag-ink:#84325B;--tag-bg:#FDE1F0}
+.syntax-tag[data-tag="em"]{--tag-ink:#3A4B97;--tag-bg:#E4E8FB}
+.syntax-tag[data-tag="doctype"]{--tag-ink:#46556A;--tag-bg:#E9EDF2}
+.syntax-attr{color:#7D480A}.syntax-value{color:#196548}.syntax-comment{color:#4C5B71;background:#E9EDF3;border-radius:.19em}
+.sample-code .syntax-tag{font-weight:800}
+.tag-ref{font-family:var(--mono);font-size:.96em;font-weight:750;padding:.06em .18em;white-space:nowrap}
+.lesson h3 .tag-ref{font-size:1em;padding:.10em .24em}
+.badge-art .syntax-tag{color:var(--tag-ink);background-color:var(--tag-bg)}
 .editor-stack{position:relative;flex:1;min-width:0;background:#fafcff}
 .editor-stack pre,.editor-stack textarea{font: .94rem/1.55 var(--mono);letter-spacing:normal;tab-size:2;white-space:pre;overflow:auto;margin:0;padding:11px;border:0;width:100%;box-sizing:border-box;word-spacing:normal}
 .editor-stack pre{position:absolute;inset:0;height:100%;pointer-events:none;color:#223963;background:#fafcff}
@@ -18,7 +52,7 @@
 @media(forced-colors:active){.editor-stack pre{visibility:hidden}.editor-stack textarea,.editor-stack textarea::selection{color:CanvasText}}
 </style></head><body>
 <header class="mast"><div class="wrap"><div class="brand"><code>&lt;/&gt;</code>S1 COMPUTER LITERACY</div><a href="#notes">Notes &amp; references</a></div></header>
-<section class="hero" id="hero"><div class="wrap"><div><p>Topic 4</p><h1>Basic HTML Tags</h1><p>Learn what each tag does. See the code and the result. Then try it yourself.</p></div><div class="badge-art" aria-hidden="true"><span>&lt;h1&gt;</span><span>&lt;img&gt;</span></div></div></section>
+<section class="hero" id="hero"><div class="wrap"><div><p>Topic 4</p><h1>Basic HTML Tags</h1><p>Learn what each tag does. See the code and the result. Then try it yourself.</p></div><div class="badge-art" aria-hidden="true"><span class="syntax-tag" data-tag="h1">&lt;h1&gt;</span><span class="syntax-tag" data-tag="img">&lt;img&gt;</span></div></div></section>
 <main class="wrap" id="main">
  <nav class="modebar" aria-label="Lesson mode"><a href="#learn-basics" class="mode" id="learnMode">Learn &amp; see examples</a><a href="#practice-1" class="mode" id="practiceMode">Try it yourself</a></nav>
  <div id="learn"><nav class="chapterbar" id="chapters" aria-label="Lesson topics"></nav><section id="teach" aria-label="Teaching examples"></section></div>
@@ -134,14 +168,26 @@ function render(str){
 const node=(tag,text,cl)=>{const x=document.createElement(tag);if(text!==null&&text!==undefined)x.textContent=text;if(cl)x.className=cl;return x;};
 function link(text,href,cl){const a=node('a',text,cl);a.href=href;return a;}
 function show(frame,html){const old=frame.dataset.preview;const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));frame.src=url;frame.dataset.preview=url;if(old)URL.revokeObjectURL(old);}
-const tagGroups={
- structure:new Set('html head title body'.split(' ')),
- layout:new Set('h1 h2 h3 h4 h5 h6 p br center hr div span'.split(' ')),
- format:new Set('b i u sup sub font strong em'.split(' ')),
- list:new Set('ol ul li'.split(' ')),
- media:new Set('img'.split(' ')),
- link:new Set('a'.split(' '))
-};
+const taughtTags=new Set('html head title body h1 h2 h3 h4 h5 h6 p br center hr b i u sup sub font ol ul li img a'.split(' '));
+function tagSpan(value,name,extra=''){
+ const x=node('span',value,'syntax-tag'+(extra?' '+extra:''));
+ x.dataset.tag=name;
+ return x;
+}
+function tagReferences(target,source){
+ const f=document.createDocumentFragment();
+ const pattern=/<!--\s*…\s*-->|<\/?([a-z][\w:-]*)(?:\s+[^<>]*?)?\s*\/?\s*>/gi;
+ let pos=0;
+ for(const m of source.matchAll(pattern)){
+  f.append(document.createTextNode(source.slice(pos,m.index)));
+  const name=m[1]?.toLowerCase();
+  f.append(taughtTags.has(name)?tagSpan(m[0],name,'tag-ref'):m[0].startsWith('<!--')?node('span',m[0],'syntax-comment tag-ref'):document.createTextNode(m[0]));
+  pos=m.index+m[0].length;
+ }
+ f.append(document.createTextNode(source.slice(pos)));
+ target.replaceChildren(f);
+ return target;
+}
 function highlight(target,source){
  const fragment=document.createDocumentFragment();
  const text=value=>{if(value)fragment.append(document.createTextNode(value));};
@@ -152,16 +198,14 @@ function highlight(target,source){
    text(source.slice(pos,m.index));
    const raw=m[0];pos=m.index+raw.length;
    if(raw.startsWith('<!--')){span(raw,'syntax-comment');continue;}
-   if(/^<!doctype/i.test(raw)){span(raw,'syntax-tag structure');continue;}
+   if(/^<!doctype/i.test(raw)){fragment.append(tagSpan(raw,'doctype'));continue;}
    const start=raw.match(/^<\/?([a-z][\w:-]*)/i);
    const name=start[1].toLowerCase();
-   const category=Object.keys(tagGroups).find(k=>tagGroups[k].has(name))||'structure';
-   const cl='syntax-tag '+category;
-   span(start[0],cl);
+   fragment.append(tagSpan(start[0],name));
    const tail=raw.slice(start[0].length),end=tail.match(/\/?>$/)?.[0]||'',attrs=tail.slice(0,tail.length-end.length),att=/(\s+)([^\s=/>]+)(?:(\s*=\s*)("[^"]*"|'[^']*'|[^\s>]+))?/g;
    let aPos=0;
    for(const a of attrs.matchAll(att)){text(attrs.slice(aPos,a.index));text(a[1]);span(a[2],'syntax-attr');text(a[3]);span(a[4],'syntax-value');aPos=a.index+a[0].length;}
-   text(attrs.slice(aPos));span(end,cl);
+   text(attrs.slice(aPos));if(end)fragment.append(tagSpan(end,name));
  }
  text(source.slice(pos));target.replaceChildren(fragment);
 }
@@ -170,7 +214,7 @@ function paintCode(){highlight($('paint'),code.value+'\n');alignColor();}
 
 let current=0,timer;const drafts=new Map();
 function lessonCard([tag,usage,snippet,h,note]){
- const a=node('article',null,'lesson'), title=node('h3');title.append(node('code',tag));a.append(title,node('p',usage));
+ const a=node('article',null,'lesson'), title=node('h3');tagReferences(title,tag);a.append(title,tagReferences(node('p'),usage));
  if(snippet){
   const pair=node('div',null,'pair'),left=node('div',null,'sample-code'),right=node('div',null,'result'),sample=render(snippet);
   const sampleCode=node('pre');highlight(sampleCode,snippet);left.append(node('span','Example code','label'),sampleCode);
@@ -178,7 +222,7 @@ function lessonCard([tag,usage,snippet,h,note]){
   if(tag!=='<head>'){const f=node('iframe');f.title='Browser result for '+tag;f.style.height=h+'px';f.sandbox='allow-popups allow-popups-to-escape-sandbox';f.referrerPolicy='no-referrer';right.append(f);show(f,sample.html);}else right.append(node('div','The page body stays blank.','tabtitle'));
   pair.append(left,right);a.append(pair);
  }
- if(note)a.append(node('p',note,'note'));
+ if(note)a.append(tagReferences(node('p',null,'note'),note));
  return a;
 }
 function learn(i){
@@ -188,7 +232,7 @@ function learn(i){
  const s=sections[i], box=$('teach');
  for(const f of box.querySelectorAll('iframe'))URL.revokeObjectURL(f.dataset.preview);
  const head=node('h2',s.title,'chaptertitle');head.id='topicTitle';head.tabIndex=-1;
- box.replaceChildren(head,node('p',s.hint,'chapterhint'),...s.entries.map(lessonCard));
+ box.replaceChildren(head,tagReferences(node('p',null,'chapterhint'),s.hint),...s.entries.map(lessonCard));
  const end=node('div',null,'chapterend');end.append(link('Practise this topic','#practice-'+s.first,'sectionbutton primary'));
  if(i+1<sections.length)end.append(link('Next topic: '+sections[i+1].title,'#learn-'+sections[i+1].id,'sectionbutton'));
  box.append(end);
@@ -198,7 +242,7 @@ function practise(i){
  const result=$('practice');$('learn').hidden=true;result.hidden=false;
  $('practiceMode').setAttribute('aria-current','page');$('learnMode').removeAttribute('aria-current');
  current=i;const l=lessons[i];$('example').value=String(i);
- $('task').textContent=l.task;code.value=drafts.get(i)??l.code;$('status').textContent='';
+ tagReferences($('task'),l.task);code.value=drafts.get(i)??l.code;$('status').textContent='';
  const g=l.g<sections.length?l.g:0;$('backLearn').href='#learn-'+sections[g].id;
  clearTimeout(timer);refresh();
 }
